@@ -811,6 +811,628 @@
     }
   },
   {
+    "id": 9307948464,
+    "title": "Nike V2K Run",
+    "price": "40.0",
+    "currency": "EUR",
+    "url": "https://www.vinted.ie/items/9307948464-nike-v2k-run",
+    "image": null,
+    "status": "Good",
+    "raw": {
+      "id": 9307948464,
+      "title": "Nike V2K Run",
+      "user_id": 3146447592,
+      "price": {
+        "amount": "40.0",
+        "currency_code": "EUR"
+      },
+      "currency": "EUR",
+      "user": {
+        "id": 3146447592,
+        "login": "arielogy",
+        "photo": {
+          "id": 349451664,
+          "width": 577,
+          "height": 800,
+          "temp_uuid": null,
+          "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/f800/0e493227.jpeg?s=b3dc37b6ac156bf558acbbccad0d99cc3aa0017f",
+          "full_size_url": "https://images1.vinted.net/tc/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/0e493227.jpeg?s=6ec2ee8a494492eb7110f3362ed411672fe98789",
+          "dominant_color": "#31abc2",
+          "dominant_color_opaque": "#C1E6ED",
+          "thumbnails": [
+            {
+              "type": "thumb310",
+              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/310x310/0e493227.jpeg?s=b7a47ebbace56601ed004eec0fcce2dcff041817",
+              "width": 310,
+              "height": 310,
+              "original_size": null
+            },
+            {
+              "type": "thumb150",
+              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/150x150/0e493227.jpeg?s=338e3447992ebed0ef1d553452e0d6105a0fabc3",
+              "width": 150,
+              "height": 150,
+              "original_size": null
+            },
+            {
+              "type": "thumb100",
+              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/100x100/0e493227.jpeg?s=534dfa408171c013434f4256a735aa83355c16ed",
+              "width": 100,
+              "height": 100,
+              "original_size": null
+            },
+            {
+              "type": "thumb50",
+              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/50x50/0e493227.jpeg?s=116d8eb3737724ec68f8b2ba457049e0ad04abfb",
+              "width": 50,
+              "height": 50,
+              "original_size": null
+            },
+            {
+              "type": "thumb20",
+              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/20x20/0e493227.jpeg?s=d508fad579e85b5d22cb7583b1092f443943a070",
+              "width": 20,
+              "height": 20,
+              "original_size": null
+            }
+          ],
+          "is_suspicious": false,
+          "is_hidden": false,
+          "extra": {},
+          "orientation": null,
+          "high_resolution": {
+            "id": "01_02494_eEuX2oeb77Bkk14ZbunH3iLJ",
+            "timestamp": 1793648441,
+            "orientation": null
+          }
+        },
+        "profile_url": "https://www.vinted.ie/member/3146447592-arielogy",
+        "business": false
+      },
+      "path": "/items/9307948464-nike-v2k-run",
+      "is_draft": false,
+      "is_closed": false,
+      "is_reserved": false,
+      "is_hidden": false,
+      "transaction_permitted": true,
+      "is_processing": false,
+      "is_business_user": false,
+      "favourite_count": 11,
+      "is_favourite": false,
+      "service_fee": {
+        "amount": "2.7",
+        "currency_code": "EUR"
+      },
+      "total_item_price": {
+        "amount": "42.7",
+        "currency_code": "EUR"
+      },
+      "photos": [
+        {
+          "id": 39399328131,
+          "image_no": 1,
+          "width": 600,
+          "height": 800,
+          "dominant_color": "#4F5456",
+          "dominant_color_opaque": "#CACCCC",
+          "url": "https://images1.vinted.net/t/05_0193d_mFQVsVegG1iWhyuDaD8sADEZ/f800/225d24c9.jpeg?s=a998af4f4a8fcbc04240d417d84c191a08e9d4b6",
+          "full_size_url": "https://images1.vinted.net/tc/05_0193d_mFQVsVegG1iWhyuDaD8sADEZ/225d24c9.jpeg?s=d8ade0f9f07c512127d14f250da390ec20c418f7",
+          "is_main": true,
+          "thumbnails": [
+            {
+              "type": "thumb70x100",
+              "url": "https://images1.vinted.net/t/05_0193d_mFQVsVegG1iWhyuDaD8sADEZ/70x100/225d24c9.jpeg?s=e264eaa836371cb3ca48f961b64cd850d540104d",
+              "width": 70,
+              "height": 100,
+              "original_size": null
+            },
+            {
+              "type": "thumb150x210",
+              "url": "https://images1.vinted.net/t/05_0193d_mFQVsVegG1iWhyuDaD8sADEZ/150x210/225d24c9.jpeg?s=53ee3020fc88a08013fafa8535fc7dff0c7c2be9",
+              "width": 150,
+              "height": 210,
+              "original_size": null
+            },
+            {
+              "type": "thumb310x430",
+              "url": "https://images1.vinted.net/t/05_0193d_mFQVsVegG1iWhyuDaD8sADEZ/310x430/225d24c9.jpeg?s=a4cc098ce2a6d05c0e3eb34e09d1ae831772b83c",
+              "width": 310,
+              "height": 430,
+              "original_size": null
+            },
+            {
+              "type": "thumb428x624",
+              "url": "https://images1.vinted.net/t/05_0193d_mFQVsVegG1iWhyuDaD8sADEZ/f800/225d24c9.jpeg?s=a998af4f4a8fcbc04240d417d84c191a08e9d4b6",
+              "width": 321,
+              "height": 428,
+              "original_size": true
+            },
+            {
+              "type": "thumb624x428",
+              "url": "https://images1.vinted.net/t/05_0193d_mFQVsVegG1iWhyuDaD8sADEZ/f800/225d24c9.jpeg?s=a998af4f4a8fcbc04240d417d84c191a08e9d4b6",
+              "width": 468,
+              "height": 624,
+              "original_size": true
+            },
+            {
+              "type": "thumb364x428",
+              "url": "https://images1.vinted.net/t/05_0193d_mFQVsVegG1iWhyuDaD8sADEZ/f800/225d24c9.jpeg?s=a998af4f4a8fcbc04240d417d84c191a08e9d4b6",
+              "width": 273,
+              "height": 364,
+              "original_size": true
+            }
+          ],
+          "is_suspicious": false,
+          "is_hidden": false,
+          "extra": {},
+          "high_resolution": {
+            "id": "05_0193d_mFQVsVegG1iWhyuDaD8sADEZ",
+            "timestamp": 1783041130,
+            "orientation": 0
+          }
+        },
+        {
+          "id": 39399328132,
+          "image_no": 2,
+          "width": 600,
+          "height": 800,
+          "dominant_color": "#535B5F",
+          "dominant_color_opaque": "#CBCECF",
+          "url": "https://images1.vinted.net/t/01_00d12_2APj1oJQkq6xPpC4HjW8UCNd/f800/d5c5b856.jpeg?s=e915aa001bd15fa8dda03bf9c95fd26084d0ecf8",
+          "full_size_url": "https://images1.vinted.net/tc/01_00d12_2APj1oJQkq6xPpC4HjW8UCNd/d5c5b856.jpeg?s=5e0623cf10a6ef10b6c04f32b863e1dae95073cb",
+          "is_main": false,
+          "thumbnails": [
+            {
+              "type": "thumb70x100",
+              "url": "https://images1.vinted.net/t/01_00d12_2APj1oJQkq6xPpC4HjW8UCNd/70x100/d5c5b856.jpeg?s=e39ab9b2c346245d402ee65adf9bbf548db6a024",
+              "width": 70,
+              "height": 100,
+              "original_size": null
+            },
+            {
+              "type": "thumb150x210",
+              "url": "https://images1.vinted.net/t/01_00d12_2APj1oJQkq6xPpC4HjW8UCNd/150x210/d5c5b856.jpeg?s=305870949b8bd54b36582588444b9ab1304919f0",
+              "width": 150,
+              "height": 210,
+              "original_size": null
+            },
+            {
+              "type": "thumb310x430",
+              "url": "https://images1.vinted.net/t/01_00d12_2APj1oJQkq6xPpC4HjW8UCNd/310x430/d5c5b856.jpeg?s=b5e243cb2e089e3a5b55febacdea5fb2493cc0fa",
+              "width": 310,
+              "height": 430,
+              "original_size": null
+            },
+            {
+              "type": "thumb428x624",
+              "url": "https://images1.vinted.net/t/01_00d12_2APj1oJQkq6xPpC4HjW8UCNd/f800/d5c5b856.jpeg?s=e915aa001bd15fa8dda03bf9c95fd26084d0ecf8",
+              "width": 321,
+              "height": 428,
+              "original_size": true
+            },
+            {
+              "type": "thumb624x428",
+              "url": "https://images1.vinted.net/t/01_00d12_2APj1oJQkq6xPpC4HjW8UCNd/f800/d5c5b856.jpeg?s=e915aa001bd15fa8dda03bf9c95fd26084d0ecf8",
+              "width": 468,
+              "height": 624,
+              "original_size": true
+            },
+            {
+              "type": "thumb364x428",
+              "url": "https://images1.vinted.net/t/01_00d12_2APj1oJQkq6xPpC4HjW8UCNd/f800/d5c5b856.jpeg?s=e915aa001bd15fa8dda03bf9c95fd26084d0ecf8",
+              "width": 273,
+              "height": 364,
+              "original_size": true
+            }
+          ],
+          "is_suspicious": false,
+          "is_hidden": false,
+          "extra": {},
+          "high_resolution": {
+            "id": "01_00d12_2APj1oJQkq6xPpC4HjW8UCNd",
+            "timestamp": 1783041130,
+            "orientation": 0
+          }
+        },
+        {
+          "id": 39399328133,
+          "image_no": 3,
+          "width": 600,
+          "height": 800,
+          "dominant_color": "#626768",
+          "dominant_color_opaque": "#D0D1D2",
+          "url": "https://images1.vinted.net/t/01_01680_1SsZbE9AunRr84LtDvMXytvH/f800/e98e9e1b.jpeg?s=9d03dd2f51e1538775f812fa84733c11d6da95da",
+          "full_size_url": "https://images1.vinted.net/tc/01_01680_1SsZbE9AunRr84LtDvMXytvH/e98e9e1b.jpeg?s=2c76ec395e233c39697759b667f36ad1f3be0569",
+          "is_main": false,
+          "thumbnails": [
+            {
+              "type": "thumb70x100",
+              "url": "https://images1.vinted.net/t/01_01680_1SsZbE9AunRr84LtDvMXytvH/70x100/e98e9e1b.jpeg?s=4d7df4c68443b20e3a47bc7ed8fa26d854e1d5ea",
+              "width": 70,
+              "height": 100,
+              "original_size": null
+            },
+            {
+              "type": "thumb150x210",
+              "url": "https://images1.vinted.net/t/01_01680_1SsZbE9AunRr84LtDvMXytvH/150x210/e98e9e1b.jpeg?s=671714179836b6c8ca2da4a55989cc99db9eec1b",
+              "width": 150,
+              "height": 210,
+              "original_size": null
+            },
+            {
+              "type": "thumb310x430",
+              "url": "https://images1.vinted.net/t/01_01680_1SsZbE9AunRr84LtDvMXytvH/310x430/e98e9e1b.jpeg?s=80d696ced33b3b2ed590dc91937850a725e5201b",
+              "width": 310,
+              "height": 430,
+              "original_size": null
+            },
+            {
+              "type": "thumb428x624",
+              "url": "https://images1.vinted.net/t/01_01680_1SsZbE9AunRr84LtDvMXytvH/f800/e98e9e1b.jpeg?s=9d03dd2f51e1538775f812fa84733c11d6da95da",
+              "width": 321,
+              "height": 428,
+              "original_size": true
+            },
+            {
+              "type": "thumb624x428",
+              "url": "https://images1.vinted.net/t/01_01680_1SsZbE9AunRr84LtDvMXytvH/f800/e98e9e1b.jpeg?s=9d03dd2f51e1538775f812fa84733c11d6da95da",
+              "width": 468,
+              "height": 624,
+              "original_size": true
+            },
+            {
+              "type": "thumb364x428",
+              "url": "https://images1.vinted.net/t/01_01680_1SsZbE9AunRr84LtDvMXytvH/f800/e98e9e1b.jpeg?s=9d03dd2f51e1538775f812fa84733c11d6da95da",
+              "width": 273,
+              "height": 364,
+              "original_size": true
+            }
+          ],
+          "is_suspicious": false,
+          "is_hidden": false,
+          "extra": {},
+          "high_resolution": {
+            "id": "01_01680_1SsZbE9AunRr84LtDvMXytvH",
+            "timestamp": 1783041130,
+            "orientation": 0
+          }
+        },
+        {
+          "id": 39399328134,
+          "image_no": 4,
+          "width": 600,
+          "height": 800,
+          "dominant_color": "#3B3D3E",
+          "dominant_color_opaque": "#C4C5C5",
+          "url": "https://images1.vinted.net/t/04_01bd2_47TreUrrpCi6Rz4gDtwawJ9t/r1/f800/9db44b30.jpeg?s=bab0c2fc6f58d06d19e6b764ae74b7511412f3a0",
+          "full_size_url": "https://images1.vinted.net/tc/04_01bd2_47TreUrrpCi6Rz4gDtwawJ9t/r1/9db44b30.jpeg?s=cddb0982d7e9fccedc8f8efb5ec26f4abbe2e0b7",
+          "is_main": false,
+          "thumbnails": [
+            {
+              "type": "thumb70x100",
+              "url": "https://images1.vinted.net/t/04_01bd2_47TreUrrpCi6Rz4gDtwawJ9t/r1/70x100/9db44b30.jpeg?s=bb3910e1a7b49119d4f0774993986886b202fbac",
+              "width": 70,
+              "height": 100,
+              "original_size": null
+            },
+            {
+              "type": "thumb150x210",
+              "url": "https://images1.vinted.net/t/04_01bd2_47TreUrrpCi6Rz4gDtwawJ9t/r1/150x210/9db44b30.jpeg?s=9019f4ae089e22fccb0cc8951fd0bd004f3099b3",
+              "width": 150,
+              "height": 210,
+              "original_size": null
+            },
+            {
+              "type": "thumb310x430",
+              "url": "https://images1.vinted.net/t/04_01bd2_47TreUrrpCi6Rz4gDtwawJ9t/r1/310x430/9db44b30.jpeg?s=541468a1b52a7626702b4dcbd2d52f825125a9ee",
+              "width": 310,
+              "height": 430,
+              "original_size": null
+            },
+            {
+              "type": "thumb428x624",
+              "url": "https://images1.vinted.net/t/04_01bd2_47TreUrrpCi6Rz4gDtwawJ9t/r1/f800/9db44b30.jpeg?s=bab0c2fc6f58d06d19e6b764ae74b7511412f3a0",
+              "width": 321,
+              "height": 428,
+              "original_size": true
+            },
+            {
+              "type": "thumb624x428",
+              "url": "https://images1.vinted.net/t/04_01bd2_47TreUrrpCi6Rz4gDtwawJ9t/r1/f800/9db44b30.jpeg?s=bab0c2fc6f58d06d19e6b764ae74b7511412f3a0",
+              "width": 468,
+              "height": 624,
+              "original_size": true
+            },
+            {
+              "type": "thumb364x428",
+              "url": "https://images1.vinted.net/t/04_01bd2_47TreUrrpCi6Rz4gDtwawJ9t/r1/f800/9db44b30.jpeg?s=bab0c2fc6f58d06d19e6b764ae74b7511412f3a0",
+              "width": 273,
+              "height": 364,
+              "original_size": true
+            }
+          ],
+          "is_suspicious": false,
+          "is_hidden": false,
+          "extra": {},
+          "high_resolution": {
+            "id": "04_01bd2_47TreUrrpCi6Rz4gDtwawJ9t",
+            "timestamp": 1783041130,
+            "orientation": 1
+          }
+        }
+      ],
+      "is_heavy_bulky": false,
+      "brand": "Nike",
+      "size": "50",
+      "status": "Good",
+      "item_box": {
+        "first_line": "Nike",
+        "second_line": "50 · Good",
+        "exposures": [],
+        "ff_exposures": [],
+        "accessibility_label": "Nike V2K Run, brand: Nike, condition: Good, size: 50, €40.00, €42.70 includes Vinted fee",
+        "item_id": 9307948464
+      },
+      "url": "https://www.vinted.ie/items/9307948464-nike-v2k-run",
+      "item_alert_type": null,
+      "promoted": false,
+      "can_push_up": false,
+      "can_edit": false,
+      "stats_visible": false,
+      "view_count": 0,
+      "push_up": {},
+      "item_closing_action": null
+    }
+  },
+  {
+    "id": 9006583115,
+    "title": "Hello Kitty Tee",
+    "price": "18.0",
+    "currency": "EUR",
+    "url": "https://www.vinted.ie/items/9006583115-hello-kitty-tee",
+    "image": null,
+    "status": "New without tags",
+    "raw": {
+      "id": 9006583115,
+      "title": "Hello Kitty Tee",
+      "user_id": 3146447592,
+      "price": {
+        "amount": "18.0",
+        "currency_code": "EUR"
+      },
+      "currency": "EUR",
+      "user": {
+        "id": 3146447592,
+        "login": "arielogy",
+        "photo": {
+          "id": 349451664,
+          "width": 577,
+          "height": 800,
+          "temp_uuid": null,
+          "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/f800/0e493227.jpeg?s=b3dc37b6ac156bf558acbbccad0d99cc3aa0017f",
+          "full_size_url": "https://images1.vinted.net/tc/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/0e493227.jpeg?s=6ec2ee8a494492eb7110f3362ed411672fe98789",
+          "dominant_color": "#31abc2",
+          "dominant_color_opaque": "#C1E6ED",
+          "thumbnails": [
+            {
+              "type": "thumb310",
+              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/310x310/0e493227.jpeg?s=b7a47ebbace56601ed004eec0fcce2dcff041817",
+              "width": 310,
+              "height": 310,
+              "original_size": null
+            },
+            {
+              "type": "thumb150",
+              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/150x150/0e493227.jpeg?s=338e3447992ebed0ef1d553452e0d6105a0fabc3",
+              "width": 150,
+              "height": 150,
+              "original_size": null
+            },
+            {
+              "type": "thumb100",
+              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/100x100/0e493227.jpeg?s=534dfa408171c013434f4256a735aa83355c16ed",
+              "width": 100,
+              "height": 100,
+              "original_size": null
+            },
+            {
+              "type": "thumb50",
+              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/50x50/0e493227.jpeg?s=116d8eb3737724ec68f8b2ba457049e0ad04abfb",
+              "width": 50,
+              "height": 50,
+              "original_size": null
+            },
+            {
+              "type": "thumb20",
+              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/20x20/0e493227.jpeg?s=d508fad579e85b5d22cb7583b1092f443943a070",
+              "width": 20,
+              "height": 20,
+              "original_size": null
+            }
+          ],
+          "is_suspicious": false,
+          "is_hidden": false,
+          "extra": {},
+          "orientation": null,
+          "high_resolution": {
+            "id": "01_02494_eEuX2oeb77Bkk14ZbunH3iLJ",
+            "timestamp": 1793648441,
+            "orientation": null
+          }
+        },
+        "profile_url": "https://www.vinted.ie/member/3146447592-arielogy",
+        "business": false
+      },
+      "path": "/items/9006583115-hello-kitty-tee",
+      "is_draft": false,
+      "is_closed": false,
+      "is_reserved": false,
+      "is_hidden": false,
+      "transaction_permitted": true,
+      "is_processing": false,
+      "is_business_user": false,
+      "favourite_count": 10,
+      "is_favourite": false,
+      "service_fee": {
+        "amount": "1.6",
+        "currency_code": "EUR"
+      },
+      "total_item_price": {
+        "amount": "19.6",
+        "currency_code": "EUR"
+      },
+      "photos": [
+        {
+          "id": 38106245125,
+          "image_no": 1,
+          "width": 600,
+          "height": 800,
+          "dominant_color": "#95A7BD",
+          "dominant_color_opaque": "#DFE5EB",
+          "url": "https://images1.vinted.net/t/06_007f1_EMgbUnRdJYanPuoijkAZc3sv/f800/8f050328.jpeg?s=963801ea711a6ead04ab132e8015b99954532808",
+          "full_size_url": "https://images1.vinted.net/tc/06_007f1_EMgbUnRdJYanPuoijkAZc3sv/8f050328.jpeg?s=240e3d6807cca39230961ece52556812c6a74461",
+          "is_main": true,
+          "thumbnails": [
+            {
+              "type": "thumb70x100",
+              "url": "https://images1.vinted.net/t/06_007f1_EMgbUnRdJYanPuoijkAZc3sv/70x100/8f050328.jpeg?s=646dc28853bb316d6f8900b666396d06070192ea",
+              "width": 70,
+              "height": 100,
+              "original_size": null
+            },
+            {
+              "type": "thumb150x210",
+              "url": "https://images1.vinted.net/t/06_007f1_EMgbUnRdJYanPuoijkAZc3sv/150x210/8f050328.jpeg?s=f0c053339fe3486f7dd6e5e4735e049605c31041",
+              "width": 150,
+              "height": 210,
+              "original_size": null
+            },
+            {
+              "type": "thumb310x430",
+              "url": "https://images1.vinted.net/t/06_007f1_EMgbUnRdJYanPuoijkAZc3sv/310x430/8f050328.jpeg?s=4065ef7898585746852ea72aa000ab5a533430c2",
+              "width": 310,
+              "height": 430,
+              "original_size": null
+            },
+            {
+              "type": "thumb428x624",
+              "url": "https://images1.vinted.net/t/06_007f1_EMgbUnRdJYanPuoijkAZc3sv/f800/8f050328.jpeg?s=963801ea711a6ead04ab132e8015b99954532808",
+              "width": 321,
+              "height": 428,
+              "original_size": true
+            },
+            {
+              "type": "thumb624x428",
+              "url": "https://images1.vinted.net/t/06_007f1_EMgbUnRdJYanPuoijkAZc3sv/f800/8f050328.jpeg?s=963801ea711a6ead04ab132e8015b99954532808",
+              "width": 468,
+              "height": 624,
+              "original_size": true
+            },
+            {
+              "type": "thumb364x428",
+              "url": "https://images1.vinted.net/t/06_007f1_EMgbUnRdJYanPuoijkAZc3sv/f800/8f050328.jpeg?s=963801ea711a6ead04ab132e8015b99954532808",
+              "width": 273,
+              "height": 364,
+              "original_size": true
+            }
+          ],
+          "is_suspicious": false,
+          "is_hidden": false,
+          "extra": {},
+          "high_resolution": {
+            "id": "06_007f1_EMgbUnRdJYanPuoijkAZc3sv",
+            "timestamp": 1779734934,
+            "orientation": 0
+          }
+        },
+        {
+          "id": 38106245131,
+          "image_no": 2,
+          "width": 600,
+          "height": 800,
+          "dominant_color": "#8E8C88",
+          "dominant_color_opaque": "#DDDDDB",
+          "url": "https://images1.vinted.net/t/01_0093c_2m6zU7p43NAJqEJPxQzKGHNR/f800/f19cfc5c.jpeg?s=2285da768dfcf36af79fce117c80784faa51e553",
+          "full_size_url": "https://images1.vinted.net/tc/01_0093c_2m6zU7p43NAJqEJPxQzKGHNR/f19cfc5c.jpeg?s=74b572ad5a7f557edf4332a7185d31f2644ac610",
+          "is_main": false,
+          "thumbnails": [
+            {
+              "type": "thumb70x100",
+              "url": "https://images1.vinted.net/t/01_0093c_2m6zU7p43NAJqEJPxQzKGHNR/70x100/f19cfc5c.jpeg?s=92f73183024b8e2d3340fb2761d1fdfcb5bff04c",
+              "width": 70,
+              "height": 100,
+              "original_size": null
+            },
+            {
+              "type": "thumb150x210",
+              "url": "https://images1.vinted.net/t/01_0093c_2m6zU7p43NAJqEJPxQzKGHNR/150x210/f19cfc5c.jpeg?s=c3447892262376b355670d59cc9fb33c2c73a660",
+              "width": 150,
+              "height": 210,
+              "original_size": null
+            },
+            {
+              "type": "thumb310x430",
+              "url": "https://images1.vinted.net/t/01_0093c_2m6zU7p43NAJqEJPxQzKGHNR/310x430/f19cfc5c.jpeg?s=43e1642ee6a21e81b5d2ad81940d363ae3f2ee15",
+              "width": 310,
+              "height": 430,
+              "original_size": null
+            },
+            {
+              "type": "thumb428x624",
+              "url": "https://images1.vinted.net/t/01_0093c_2m6zU7p43NAJqEJPxQzKGHNR/f800/f19cfc5c.jpeg?s=2285da768dfcf36af79fce117c80784faa51e553",
+              "width": 321,
+              "height": 428,
+              "original_size": true
+            },
+            {
+              "type": "thumb624x428",
+              "url": "https://images1.vinted.net/t/01_0093c_2m6zU7p43NAJqEJPxQzKGHNR/f800/f19cfc5c.jpeg?s=2285da768dfcf36af79fce117c80784faa51e553",
+              "width": 468,
+              "height": 624,
+              "original_size": true
+            },
+            {
+              "type": "thumb364x428",
+              "url": "https://images1.vinted.net/t/01_0093c_2m6zU7p43NAJqEJPxQzKGHNR/f800/f19cfc5c.jpeg?s=2285da768dfcf36af79fce117c80784faa51e553",
+              "width": 273,
+              "height": 364,
+              "original_size": true
+            }
+          ],
+          "is_suspicious": false,
+          "is_hidden": false,
+          "extra": {},
+          "high_resolution": {
+            "id": "01_0093c_2m6zU7p43NAJqEJPxQzKGHNR",
+            "timestamp": 1779734934,
+            "orientation": 0
+          }
+        }
+      ],
+      "is_heavy_bulky": false,
+      "brand": "",
+      "size": "L",
+      "status": "New without tags",
+      "item_box": {
+        "first_line": "Hello Kitty Tee",
+        "second_line": "L · New without tags",
+        "exposures": [],
+        "ff_exposures": [],
+        "accessibility_label": "Hello Kitty Tee, condition: New without tags, size: L, €18.00, €19.60 includes Vinted fee",
+        "item_id": 9006583115
+      },
+      "url": "https://www.vinted.ie/items/9006583115-hello-kitty-tee",
+      "item_alert_type": null,
+      "promoted": false,
+      "can_push_up": false,
+      "can_edit": false,
+      "stats_visible": false,
+      "view_count": 0,
+      "push_up": {},
+      "item_closing_action": null
+    }
+  },
+  {
     "id": 9006543494,
     "title": "Craig Morrison Superspike DJ Messenger Bag",
     "price": "400.0",
@@ -1748,1002 +2370,6 @@
     }
   },
   {
-    "id": 9007061638,
-    "title": "Loewe Puzzle Denim Jeans",
-    "price": "90.0",
-    "currency": "EUR",
-    "url": "https://www.vinted.ie/items/9007061638-loewe-puzzle-denim-jeans",
-    "image": null,
-    "status": "New without tags",
-    "raw": {
-      "id": 9007061638,
-      "title": "Loewe Puzzle Denim Jeans",
-      "user_id": 3146447592,
-      "price": {
-        "amount": "90.0",
-        "currency_code": "EUR"
-      },
-      "currency": "EUR",
-      "user": {
-        "id": 3146447592,
-        "login": "arielogy",
-        "photo": {
-          "id": 349451664,
-          "width": 577,
-          "height": 800,
-          "temp_uuid": null,
-          "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/f800/0e493227.jpeg?s=b3dc37b6ac156bf558acbbccad0d99cc3aa0017f",
-          "full_size_url": "https://images1.vinted.net/tc/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/0e493227.jpeg?s=6ec2ee8a494492eb7110f3362ed411672fe98789",
-          "dominant_color": "#31abc2",
-          "dominant_color_opaque": "#C1E6ED",
-          "thumbnails": [
-            {
-              "type": "thumb310",
-              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/310x310/0e493227.jpeg?s=b7a47ebbace56601ed004eec0fcce2dcff041817",
-              "width": 310,
-              "height": 310,
-              "original_size": null
-            },
-            {
-              "type": "thumb150",
-              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/150x150/0e493227.jpeg?s=338e3447992ebed0ef1d553452e0d6105a0fabc3",
-              "width": 150,
-              "height": 150,
-              "original_size": null
-            },
-            {
-              "type": "thumb100",
-              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/100x100/0e493227.jpeg?s=534dfa408171c013434f4256a735aa83355c16ed",
-              "width": 100,
-              "height": 100,
-              "original_size": null
-            },
-            {
-              "type": "thumb50",
-              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/50x50/0e493227.jpeg?s=116d8eb3737724ec68f8b2ba457049e0ad04abfb",
-              "width": 50,
-              "height": 50,
-              "original_size": null
-            },
-            {
-              "type": "thumb20",
-              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/20x20/0e493227.jpeg?s=d508fad579e85b5d22cb7583b1092f443943a070",
-              "width": 20,
-              "height": 20,
-              "original_size": null
-            }
-          ],
-          "is_suspicious": false,
-          "is_hidden": false,
-          "extra": {},
-          "orientation": null,
-          "high_resolution": {
-            "id": "01_02494_eEuX2oeb77Bkk14ZbunH3iLJ",
-            "timestamp": 1793648441,
-            "orientation": null
-          }
-        },
-        "profile_url": "https://www.vinted.ie/member/3146447592-arielogy",
-        "business": false
-      },
-      "path": "/items/9007061638-loewe-puzzle-denim-jeans",
-      "is_draft": false,
-      "is_closed": false,
-      "is_reserved": false,
-      "is_hidden": false,
-      "transaction_permitted": true,
-      "is_processing": false,
-      "is_business_user": false,
-      "favourite_count": 3,
-      "is_favourite": false,
-      "service_fee": {
-        "amount": "5.2",
-        "currency_code": "EUR"
-      },
-      "total_item_price": {
-        "amount": "95.2",
-        "currency_code": "EUR"
-      },
-      "photos": [
-        {
-          "id": 38108302612,
-          "image_no": 1,
-          "width": 600,
-          "height": 800,
-          "dominant_color": "#2F3944",
-          "dominant_color_opaque": "#C1C4C7",
-          "url": "https://images1.vinted.net/t/06_013d4_kECZEAj2AfuLCwWJ683LhdA7/f800/ee67d3cb.jpeg?s=3d438d7454ecae1927310cee6a7e66b3ceaaa480",
-          "full_size_url": "https://images1.vinted.net/tc/06_013d4_kECZEAj2AfuLCwWJ683LhdA7/ee67d3cb.jpeg?s=267c841bfc7031420cfcae01855ed45d818beb3c",
-          "is_main": true,
-          "thumbnails": [
-            {
-              "type": "thumb70x100",
-              "url": "https://images1.vinted.net/t/06_013d4_kECZEAj2AfuLCwWJ683LhdA7/70x100/ee67d3cb.jpeg?s=eed751acc2243531f46378fb552a5b4c81fba9d8",
-              "width": 70,
-              "height": 100,
-              "original_size": null
-            },
-            {
-              "type": "thumb150x210",
-              "url": "https://images1.vinted.net/t/06_013d4_kECZEAj2AfuLCwWJ683LhdA7/150x210/ee67d3cb.jpeg?s=9b983db8f2b3e94c9d621cab1d210c4d8350ee8d",
-              "width": 150,
-              "height": 210,
-              "original_size": null
-            },
-            {
-              "type": "thumb310x430",
-              "url": "https://images1.vinted.net/t/06_013d4_kECZEAj2AfuLCwWJ683LhdA7/310x430/ee67d3cb.jpeg?s=de3ff58496d8457cae461f02ced3998083cc11bb",
-              "width": 310,
-              "height": 430,
-              "original_size": null
-            },
-            {
-              "type": "thumb428x624",
-              "url": "https://images1.vinted.net/t/06_013d4_kECZEAj2AfuLCwWJ683LhdA7/f800/ee67d3cb.jpeg?s=3d438d7454ecae1927310cee6a7e66b3ceaaa480",
-              "width": 321,
-              "height": 428,
-              "original_size": true
-            },
-            {
-              "type": "thumb624x428",
-              "url": "https://images1.vinted.net/t/06_013d4_kECZEAj2AfuLCwWJ683LhdA7/f800/ee67d3cb.jpeg?s=3d438d7454ecae1927310cee6a7e66b3ceaaa480",
-              "width": 468,
-              "height": 624,
-              "original_size": true
-            },
-            {
-              "type": "thumb364x428",
-              "url": "https://images1.vinted.net/t/06_013d4_kECZEAj2AfuLCwWJ683LhdA7/f800/ee67d3cb.jpeg?s=3d438d7454ecae1927310cee6a7e66b3ceaaa480",
-              "width": 273,
-              "height": 364,
-              "original_size": true
-            }
-          ],
-          "is_suspicious": false,
-          "is_hidden": false,
-          "extra": {},
-          "high_resolution": {
-            "id": "06_013d4_kECZEAj2AfuLCwWJ683LhdA7",
-            "timestamp": 1779738201,
-            "orientation": 0
-          }
-        },
-        {
-          "id": 38108302615,
-          "image_no": 2,
-          "width": 600,
-          "height": 800,
-          "dominant_color": "#1F2D3C",
-          "dominant_color_opaque": "#BCC0C5",
-          "url": "https://images1.vinted.net/t/06_00a13_B8teyRbM6aLH9pytMazpoxYR/f800/5a6dacb3.jpeg?s=823d40c55d010a42d9ccd95b873454e8798d775e",
-          "full_size_url": "https://images1.vinted.net/tc/06_00a13_B8teyRbM6aLH9pytMazpoxYR/5a6dacb3.jpeg?s=c7e6a7869e6ac530038dcb9c198d8ee11c3fe00a",
-          "is_main": false,
-          "thumbnails": [
-            {
-              "type": "thumb70x100",
-              "url": "https://images1.vinted.net/t/06_00a13_B8teyRbM6aLH9pytMazpoxYR/70x100/5a6dacb3.jpeg?s=01d0b511bf7707d0f81dc823dbec0f91db588fee",
-              "width": 70,
-              "height": 100,
-              "original_size": null
-            },
-            {
-              "type": "thumb150x210",
-              "url": "https://images1.vinted.net/t/06_00a13_B8teyRbM6aLH9pytMazpoxYR/150x210/5a6dacb3.jpeg?s=d8b87f814c32949b12fac0faef3ffec0d63543c6",
-              "width": 150,
-              "height": 210,
-              "original_size": null
-            },
-            {
-              "type": "thumb310x430",
-              "url": "https://images1.vinted.net/t/06_00a13_B8teyRbM6aLH9pytMazpoxYR/310x430/5a6dacb3.jpeg?s=9b45b072efba4d33bc24a4d031830080d9edb68c",
-              "width": 310,
-              "height": 430,
-              "original_size": null
-            },
-            {
-              "type": "thumb428x624",
-              "url": "https://images1.vinted.net/t/06_00a13_B8teyRbM6aLH9pytMazpoxYR/f800/5a6dacb3.jpeg?s=823d40c55d010a42d9ccd95b873454e8798d775e",
-              "width": 321,
-              "height": 428,
-              "original_size": true
-            },
-            {
-              "type": "thumb624x428",
-              "url": "https://images1.vinted.net/t/06_00a13_B8teyRbM6aLH9pytMazpoxYR/f800/5a6dacb3.jpeg?s=823d40c55d010a42d9ccd95b873454e8798d775e",
-              "width": 468,
-              "height": 624,
-              "original_size": true
-            },
-            {
-              "type": "thumb364x428",
-              "url": "https://images1.vinted.net/t/06_00a13_B8teyRbM6aLH9pytMazpoxYR/f800/5a6dacb3.jpeg?s=823d40c55d010a42d9ccd95b873454e8798d775e",
-              "width": 273,
-              "height": 364,
-              "original_size": true
-            }
-          ],
-          "is_suspicious": false,
-          "is_hidden": false,
-          "extra": {},
-          "high_resolution": {
-            "id": "06_00a13_B8teyRbM6aLH9pytMazpoxYR",
-            "timestamp": 1779738201,
-            "orientation": 0
-          }
-        },
-        {
-          "id": 38108302620,
-          "image_no": 3,
-          "width": 600,
-          "height": 800,
-          "dominant_color": "#999EA4",
-          "dominant_color_opaque": "#E0E2E4",
-          "url": "https://images1.vinted.net/t/01_0093d_AriX32qiWKgupNCduy561t6Z/f800/2163f535.jpeg?s=a305dbcf3f8b83626b2fa283bbeb3edd56204ca4",
-          "full_size_url": "https://images1.vinted.net/tc/01_0093d_AriX32qiWKgupNCduy561t6Z/2163f535.jpeg?s=2d5299c339d2c22dae5aa988582202f4f48f63ae",
-          "is_main": false,
-          "thumbnails": [
-            {
-              "type": "thumb70x100",
-              "url": "https://images1.vinted.net/t/01_0093d_AriX32qiWKgupNCduy561t6Z/70x100/2163f535.jpeg?s=369f5027d8b53cbe79941a3c2299cc902eb8628d",
-              "width": 70,
-              "height": 100,
-              "original_size": null
-            },
-            {
-              "type": "thumb150x210",
-              "url": "https://images1.vinted.net/t/01_0093d_AriX32qiWKgupNCduy561t6Z/150x210/2163f535.jpeg?s=55fd9adeb962e0f24fdcdf33c192a26ee7066c58",
-              "width": 150,
-              "height": 210,
-              "original_size": null
-            },
-            {
-              "type": "thumb310x430",
-              "url": "https://images1.vinted.net/t/01_0093d_AriX32qiWKgupNCduy561t6Z/310x430/2163f535.jpeg?s=545d541aa8bef628c088ecc52505bd956f45e304",
-              "width": 310,
-              "height": 430,
-              "original_size": null
-            },
-            {
-              "type": "thumb428x624",
-              "url": "https://images1.vinted.net/t/01_0093d_AriX32qiWKgupNCduy561t6Z/f800/2163f535.jpeg?s=a305dbcf3f8b83626b2fa283bbeb3edd56204ca4",
-              "width": 321,
-              "height": 428,
-              "original_size": true
-            },
-            {
-              "type": "thumb624x428",
-              "url": "https://images1.vinted.net/t/01_0093d_AriX32qiWKgupNCduy561t6Z/f800/2163f535.jpeg?s=a305dbcf3f8b83626b2fa283bbeb3edd56204ca4",
-              "width": 468,
-              "height": 624,
-              "original_size": true
-            },
-            {
-              "type": "thumb364x428",
-              "url": "https://images1.vinted.net/t/01_0093d_AriX32qiWKgupNCduy561t6Z/f800/2163f535.jpeg?s=a305dbcf3f8b83626b2fa283bbeb3edd56204ca4",
-              "width": 273,
-              "height": 364,
-              "original_size": true
-            }
-          ],
-          "is_suspicious": false,
-          "is_hidden": false,
-          "extra": {},
-          "high_resolution": {
-            "id": "01_0093d_AriX32qiWKgupNCduy561t6Z",
-            "timestamp": 1779738201,
-            "orientation": 0
-          }
-        },
-        {
-          "id": 38108302629,
-          "image_no": 4,
-          "width": 600,
-          "height": 800,
-          "dominant_color": "#C6C9CC",
-          "dominant_color_opaque": "#EEEFF0",
-          "url": "https://images1.vinted.net/t/06_01d5d_UYDFoNqj6wkFDhMed8ziXAeR/f800/8da85567.jpeg?s=35ceb496d6e960d3b4b71dab8434030da8d37057",
-          "full_size_url": "https://images1.vinted.net/tc/06_01d5d_UYDFoNqj6wkFDhMed8ziXAeR/8da85567.jpeg?s=fc944328fa991937321335062d5104ad8ec9bf19",
-          "is_main": false,
-          "thumbnails": [
-            {
-              "type": "thumb70x100",
-              "url": "https://images1.vinted.net/t/06_01d5d_UYDFoNqj6wkFDhMed8ziXAeR/70x100/8da85567.jpeg?s=3badf4af5299ca89f0f45cb744edee52478ccd46",
-              "width": 70,
-              "height": 100,
-              "original_size": null
-            },
-            {
-              "type": "thumb150x210",
-              "url": "https://images1.vinted.net/t/06_01d5d_UYDFoNqj6wkFDhMed8ziXAeR/150x210/8da85567.jpeg?s=af68096f155543db82d61b17ae94901b45bd7537",
-              "width": 150,
-              "height": 210,
-              "original_size": null
-            },
-            {
-              "type": "thumb310x430",
-              "url": "https://images1.vinted.net/t/06_01d5d_UYDFoNqj6wkFDhMed8ziXAeR/310x430/8da85567.jpeg?s=cc4ae06d48c0bfe1fd764f0215e6c155566a5e39",
-              "width": 310,
-              "height": 430,
-              "original_size": null
-            },
-            {
-              "type": "thumb428x624",
-              "url": "https://images1.vinted.net/t/06_01d5d_UYDFoNqj6wkFDhMed8ziXAeR/f800/8da85567.jpeg?s=35ceb496d6e960d3b4b71dab8434030da8d37057",
-              "width": 321,
-              "height": 428,
-              "original_size": true
-            },
-            {
-              "type": "thumb624x428",
-              "url": "https://images1.vinted.net/t/06_01d5d_UYDFoNqj6wkFDhMed8ziXAeR/f800/8da85567.jpeg?s=35ceb496d6e960d3b4b71dab8434030da8d37057",
-              "width": 468,
-              "height": 624,
-              "original_size": true
-            },
-            {
-              "type": "thumb364x428",
-              "url": "https://images1.vinted.net/t/06_01d5d_UYDFoNqj6wkFDhMed8ziXAeR/f800/8da85567.jpeg?s=35ceb496d6e960d3b4b71dab8434030da8d37057",
-              "width": 273,
-              "height": 364,
-              "original_size": true
-            }
-          ],
-          "is_suspicious": false,
-          "is_hidden": false,
-          "extra": {},
-          "high_resolution": {
-            "id": "06_01d5d_UYDFoNqj6wkFDhMed8ziXAeR",
-            "timestamp": 1779738201,
-            "orientation": 0
-          }
-        }
-      ],
-      "is_heavy_bulky": false,
-      "brand": "Loewe",
-      "size": "L",
-      "status": "New without tags",
-      "item_box": {
-        "first_line": "Loewe",
-        "second_line": "L · New without tags",
-        "exposures": [],
-        "ff_exposures": [],
-        "accessibility_label": "Loewe Puzzle Denim Jeans, brand: Loewe, condition: New without tags, size: L, €90.00, €95.20 includes Vinted fee",
-        "item_id": 9007061638
-      },
-      "url": "https://www.vinted.ie/items/9007061638-loewe-puzzle-denim-jeans",
-      "item_alert_type": null,
-      "promoted": false,
-      "can_push_up": false,
-      "can_edit": false,
-      "stats_visible": false,
-      "view_count": 0,
-      "push_up": {},
-      "item_closing_action": null
-    }
-  },
-  {
-    "id": 9006583115,
-    "title": "Hello Kitty Tee",
-    "price": "18.0",
-    "currency": "EUR",
-    "url": "https://www.vinted.ie/items/9006583115-hello-kitty-tee",
-    "image": null,
-    "status": "New without tags",
-    "raw": {
-      "id": 9006583115,
-      "title": "Hello Kitty Tee",
-      "user_id": 3146447592,
-      "price": {
-        "amount": "18.0",
-        "currency_code": "EUR"
-      },
-      "currency": "EUR",
-      "user": {
-        "id": 3146447592,
-        "login": "arielogy",
-        "photo": {
-          "id": 349451664,
-          "width": 577,
-          "height": 800,
-          "temp_uuid": null,
-          "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/f800/0e493227.jpeg?s=b3dc37b6ac156bf558acbbccad0d99cc3aa0017f",
-          "full_size_url": "https://images1.vinted.net/tc/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/0e493227.jpeg?s=6ec2ee8a494492eb7110f3362ed411672fe98789",
-          "dominant_color": "#31abc2",
-          "dominant_color_opaque": "#C1E6ED",
-          "thumbnails": [
-            {
-              "type": "thumb310",
-              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/310x310/0e493227.jpeg?s=b7a47ebbace56601ed004eec0fcce2dcff041817",
-              "width": 310,
-              "height": 310,
-              "original_size": null
-            },
-            {
-              "type": "thumb150",
-              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/150x150/0e493227.jpeg?s=338e3447992ebed0ef1d553452e0d6105a0fabc3",
-              "width": 150,
-              "height": 150,
-              "original_size": null
-            },
-            {
-              "type": "thumb100",
-              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/100x100/0e493227.jpeg?s=534dfa408171c013434f4256a735aa83355c16ed",
-              "width": 100,
-              "height": 100,
-              "original_size": null
-            },
-            {
-              "type": "thumb50",
-              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/50x50/0e493227.jpeg?s=116d8eb3737724ec68f8b2ba457049e0ad04abfb",
-              "width": 50,
-              "height": 50,
-              "original_size": null
-            },
-            {
-              "type": "thumb20",
-              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/20x20/0e493227.jpeg?s=d508fad579e85b5d22cb7583b1092f443943a070",
-              "width": 20,
-              "height": 20,
-              "original_size": null
-            }
-          ],
-          "is_suspicious": false,
-          "is_hidden": false,
-          "extra": {},
-          "orientation": null,
-          "high_resolution": {
-            "id": "01_02494_eEuX2oeb77Bkk14ZbunH3iLJ",
-            "timestamp": 1793648441,
-            "orientation": null
-          }
-        },
-        "profile_url": "https://www.vinted.ie/member/3146447592-arielogy",
-        "business": false
-      },
-      "path": "/items/9006583115-hello-kitty-tee",
-      "is_draft": false,
-      "is_closed": false,
-      "is_reserved": false,
-      "is_hidden": false,
-      "transaction_permitted": true,
-      "is_processing": false,
-      "is_business_user": false,
-      "favourite_count": 10,
-      "is_favourite": false,
-      "service_fee": {
-        "amount": "1.6",
-        "currency_code": "EUR"
-      },
-      "total_item_price": {
-        "amount": "19.6",
-        "currency_code": "EUR"
-      },
-      "photos": [
-        {
-          "id": 38106245125,
-          "image_no": 1,
-          "width": 600,
-          "height": 800,
-          "dominant_color": "#95A7BD",
-          "dominant_color_opaque": "#DFE5EB",
-          "url": "https://images1.vinted.net/t/06_007f1_EMgbUnRdJYanPuoijkAZc3sv/f800/8f050328.jpeg?s=963801ea711a6ead04ab132e8015b99954532808",
-          "full_size_url": "https://images1.vinted.net/tc/06_007f1_EMgbUnRdJYanPuoijkAZc3sv/8f050328.jpeg?s=240e3d6807cca39230961ece52556812c6a74461",
-          "is_main": true,
-          "thumbnails": [
-            {
-              "type": "thumb70x100",
-              "url": "https://images1.vinted.net/t/06_007f1_EMgbUnRdJYanPuoijkAZc3sv/70x100/8f050328.jpeg?s=646dc28853bb316d6f8900b666396d06070192ea",
-              "width": 70,
-              "height": 100,
-              "original_size": null
-            },
-            {
-              "type": "thumb150x210",
-              "url": "https://images1.vinted.net/t/06_007f1_EMgbUnRdJYanPuoijkAZc3sv/150x210/8f050328.jpeg?s=f0c053339fe3486f7dd6e5e4735e049605c31041",
-              "width": 150,
-              "height": 210,
-              "original_size": null
-            },
-            {
-              "type": "thumb310x430",
-              "url": "https://images1.vinted.net/t/06_007f1_EMgbUnRdJYanPuoijkAZc3sv/310x430/8f050328.jpeg?s=4065ef7898585746852ea72aa000ab5a533430c2",
-              "width": 310,
-              "height": 430,
-              "original_size": null
-            },
-            {
-              "type": "thumb428x624",
-              "url": "https://images1.vinted.net/t/06_007f1_EMgbUnRdJYanPuoijkAZc3sv/f800/8f050328.jpeg?s=963801ea711a6ead04ab132e8015b99954532808",
-              "width": 321,
-              "height": 428,
-              "original_size": true
-            },
-            {
-              "type": "thumb624x428",
-              "url": "https://images1.vinted.net/t/06_007f1_EMgbUnRdJYanPuoijkAZc3sv/f800/8f050328.jpeg?s=963801ea711a6ead04ab132e8015b99954532808",
-              "width": 468,
-              "height": 624,
-              "original_size": true
-            },
-            {
-              "type": "thumb364x428",
-              "url": "https://images1.vinted.net/t/06_007f1_EMgbUnRdJYanPuoijkAZc3sv/f800/8f050328.jpeg?s=963801ea711a6ead04ab132e8015b99954532808",
-              "width": 273,
-              "height": 364,
-              "original_size": true
-            }
-          ],
-          "is_suspicious": false,
-          "is_hidden": false,
-          "extra": {},
-          "high_resolution": {
-            "id": "06_007f1_EMgbUnRdJYanPuoijkAZc3sv",
-            "timestamp": 1779734934,
-            "orientation": 0
-          }
-        },
-        {
-          "id": 38106245131,
-          "image_no": 2,
-          "width": 600,
-          "height": 800,
-          "dominant_color": "#8E8C88",
-          "dominant_color_opaque": "#DDDDDB",
-          "url": "https://images1.vinted.net/t/01_0093c_2m6zU7p43NAJqEJPxQzKGHNR/f800/f19cfc5c.jpeg?s=2285da768dfcf36af79fce117c80784faa51e553",
-          "full_size_url": "https://images1.vinted.net/tc/01_0093c_2m6zU7p43NAJqEJPxQzKGHNR/f19cfc5c.jpeg?s=74b572ad5a7f557edf4332a7185d31f2644ac610",
-          "is_main": false,
-          "thumbnails": [
-            {
-              "type": "thumb70x100",
-              "url": "https://images1.vinted.net/t/01_0093c_2m6zU7p43NAJqEJPxQzKGHNR/70x100/f19cfc5c.jpeg?s=92f73183024b8e2d3340fb2761d1fdfcb5bff04c",
-              "width": 70,
-              "height": 100,
-              "original_size": null
-            },
-            {
-              "type": "thumb150x210",
-              "url": "https://images1.vinted.net/t/01_0093c_2m6zU7p43NAJqEJPxQzKGHNR/150x210/f19cfc5c.jpeg?s=c3447892262376b355670d59cc9fb33c2c73a660",
-              "width": 150,
-              "height": 210,
-              "original_size": null
-            },
-            {
-              "type": "thumb310x430",
-              "url": "https://images1.vinted.net/t/01_0093c_2m6zU7p43NAJqEJPxQzKGHNR/310x430/f19cfc5c.jpeg?s=43e1642ee6a21e81b5d2ad81940d363ae3f2ee15",
-              "width": 310,
-              "height": 430,
-              "original_size": null
-            },
-            {
-              "type": "thumb428x624",
-              "url": "https://images1.vinted.net/t/01_0093c_2m6zU7p43NAJqEJPxQzKGHNR/f800/f19cfc5c.jpeg?s=2285da768dfcf36af79fce117c80784faa51e553",
-              "width": 321,
-              "height": 428,
-              "original_size": true
-            },
-            {
-              "type": "thumb624x428",
-              "url": "https://images1.vinted.net/t/01_0093c_2m6zU7p43NAJqEJPxQzKGHNR/f800/f19cfc5c.jpeg?s=2285da768dfcf36af79fce117c80784faa51e553",
-              "width": 468,
-              "height": 624,
-              "original_size": true
-            },
-            {
-              "type": "thumb364x428",
-              "url": "https://images1.vinted.net/t/01_0093c_2m6zU7p43NAJqEJPxQzKGHNR/f800/f19cfc5c.jpeg?s=2285da768dfcf36af79fce117c80784faa51e553",
-              "width": 273,
-              "height": 364,
-              "original_size": true
-            }
-          ],
-          "is_suspicious": false,
-          "is_hidden": false,
-          "extra": {},
-          "high_resolution": {
-            "id": "01_0093c_2m6zU7p43NAJqEJPxQzKGHNR",
-            "timestamp": 1779734934,
-            "orientation": 0
-          }
-        }
-      ],
-      "is_heavy_bulky": false,
-      "brand": "",
-      "size": "L",
-      "status": "New without tags",
-      "item_box": {
-        "first_line": "Hello Kitty Tee",
-        "second_line": "L · New without tags",
-        "exposures": [],
-        "ff_exposures": [],
-        "accessibility_label": "Hello Kitty Tee, condition: New without tags, size: L, €18.00, €19.60 includes Vinted fee",
-        "item_id": 9006583115
-      },
-      "url": "https://www.vinted.ie/items/9006583115-hello-kitty-tee",
-      "item_alert_type": null,
-      "promoted": false,
-      "can_push_up": false,
-      "can_edit": false,
-      "stats_visible": false,
-      "view_count": 0,
-      "push_up": {},
-      "item_closing_action": null
-    }
-  },
-  {
-    "id": 9307948464,
-    "title": "Nike V2K Run",
-    "price": "40.0",
-    "currency": "EUR",
-    "url": "https://www.vinted.ie/items/9307948464-nike-v2k-run",
-    "image": null,
-    "status": "Good",
-    "raw": {
-      "id": 9307948464,
-      "title": "Nike V2K Run",
-      "user_id": 3146447592,
-      "price": {
-        "amount": "40.0",
-        "currency_code": "EUR"
-      },
-      "currency": "EUR",
-      "user": {
-        "id": 3146447592,
-        "login": "arielogy",
-        "photo": {
-          "id": 349451664,
-          "width": 577,
-          "height": 800,
-          "temp_uuid": null,
-          "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/f800/0e493227.jpeg?s=b3dc37b6ac156bf558acbbccad0d99cc3aa0017f",
-          "full_size_url": "https://images1.vinted.net/tc/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/0e493227.jpeg?s=6ec2ee8a494492eb7110f3362ed411672fe98789",
-          "dominant_color": "#31abc2",
-          "dominant_color_opaque": "#C1E6ED",
-          "thumbnails": [
-            {
-              "type": "thumb310",
-              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/310x310/0e493227.jpeg?s=b7a47ebbace56601ed004eec0fcce2dcff041817",
-              "width": 310,
-              "height": 310,
-              "original_size": null
-            },
-            {
-              "type": "thumb150",
-              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/150x150/0e493227.jpeg?s=338e3447992ebed0ef1d553452e0d6105a0fabc3",
-              "width": 150,
-              "height": 150,
-              "original_size": null
-            },
-            {
-              "type": "thumb100",
-              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/100x100/0e493227.jpeg?s=534dfa408171c013434f4256a735aa83355c16ed",
-              "width": 100,
-              "height": 100,
-              "original_size": null
-            },
-            {
-              "type": "thumb50",
-              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/50x50/0e493227.jpeg?s=116d8eb3737724ec68f8b2ba457049e0ad04abfb",
-              "width": 50,
-              "height": 50,
-              "original_size": null
-            },
-            {
-              "type": "thumb20",
-              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/20x20/0e493227.jpeg?s=d508fad579e85b5d22cb7583b1092f443943a070",
-              "width": 20,
-              "height": 20,
-              "original_size": null
-            }
-          ],
-          "is_suspicious": false,
-          "is_hidden": false,
-          "extra": {},
-          "orientation": null,
-          "high_resolution": {
-            "id": "01_02494_eEuX2oeb77Bkk14ZbunH3iLJ",
-            "timestamp": 1793648441,
-            "orientation": null
-          }
-        },
-        "profile_url": "https://www.vinted.ie/member/3146447592-arielogy",
-        "business": false
-      },
-      "path": "/items/9307948464-nike-v2k-run",
-      "is_draft": false,
-      "is_closed": false,
-      "is_reserved": false,
-      "is_hidden": false,
-      "transaction_permitted": true,
-      "is_processing": false,
-      "is_business_user": false,
-      "favourite_count": 11,
-      "is_favourite": false,
-      "service_fee": {
-        "amount": "2.7",
-        "currency_code": "EUR"
-      },
-      "total_item_price": {
-        "amount": "42.7",
-        "currency_code": "EUR"
-      },
-      "photos": [
-        {
-          "id": 39399328131,
-          "image_no": 1,
-          "width": 600,
-          "height": 800,
-          "dominant_color": "#4F5456",
-          "dominant_color_opaque": "#CACCCC",
-          "url": "https://images1.vinted.net/t/05_0193d_mFQVsVegG1iWhyuDaD8sADEZ/f800/225d24c9.jpeg?s=a998af4f4a8fcbc04240d417d84c191a08e9d4b6",
-          "full_size_url": "https://images1.vinted.net/tc/05_0193d_mFQVsVegG1iWhyuDaD8sADEZ/225d24c9.jpeg?s=d8ade0f9f07c512127d14f250da390ec20c418f7",
-          "is_main": true,
-          "thumbnails": [
-            {
-              "type": "thumb70x100",
-              "url": "https://images1.vinted.net/t/05_0193d_mFQVsVegG1iWhyuDaD8sADEZ/70x100/225d24c9.jpeg?s=e264eaa836371cb3ca48f961b64cd850d540104d",
-              "width": 70,
-              "height": 100,
-              "original_size": null
-            },
-            {
-              "type": "thumb150x210",
-              "url": "https://images1.vinted.net/t/05_0193d_mFQVsVegG1iWhyuDaD8sADEZ/150x210/225d24c9.jpeg?s=53ee3020fc88a08013fafa8535fc7dff0c7c2be9",
-              "width": 150,
-              "height": 210,
-              "original_size": null
-            },
-            {
-              "type": "thumb310x430",
-              "url": "https://images1.vinted.net/t/05_0193d_mFQVsVegG1iWhyuDaD8sADEZ/310x430/225d24c9.jpeg?s=a4cc098ce2a6d05c0e3eb34e09d1ae831772b83c",
-              "width": 310,
-              "height": 430,
-              "original_size": null
-            },
-            {
-              "type": "thumb428x624",
-              "url": "https://images1.vinted.net/t/05_0193d_mFQVsVegG1iWhyuDaD8sADEZ/f800/225d24c9.jpeg?s=a998af4f4a8fcbc04240d417d84c191a08e9d4b6",
-              "width": 321,
-              "height": 428,
-              "original_size": true
-            },
-            {
-              "type": "thumb624x428",
-              "url": "https://images1.vinted.net/t/05_0193d_mFQVsVegG1iWhyuDaD8sADEZ/f800/225d24c9.jpeg?s=a998af4f4a8fcbc04240d417d84c191a08e9d4b6",
-              "width": 468,
-              "height": 624,
-              "original_size": true
-            },
-            {
-              "type": "thumb364x428",
-              "url": "https://images1.vinted.net/t/05_0193d_mFQVsVegG1iWhyuDaD8sADEZ/f800/225d24c9.jpeg?s=a998af4f4a8fcbc04240d417d84c191a08e9d4b6",
-              "width": 273,
-              "height": 364,
-              "original_size": true
-            }
-          ],
-          "is_suspicious": false,
-          "is_hidden": false,
-          "extra": {},
-          "high_resolution": {
-            "id": "05_0193d_mFQVsVegG1iWhyuDaD8sADEZ",
-            "timestamp": 1783041130,
-            "orientation": 0
-          }
-        },
-        {
-          "id": 39399328132,
-          "image_no": 2,
-          "width": 600,
-          "height": 800,
-          "dominant_color": "#535B5F",
-          "dominant_color_opaque": "#CBCECF",
-          "url": "https://images1.vinted.net/t/01_00d12_2APj1oJQkq6xPpC4HjW8UCNd/f800/d5c5b856.jpeg?s=e915aa001bd15fa8dda03bf9c95fd26084d0ecf8",
-          "full_size_url": "https://images1.vinted.net/tc/01_00d12_2APj1oJQkq6xPpC4HjW8UCNd/d5c5b856.jpeg?s=5e0623cf10a6ef10b6c04f32b863e1dae95073cb",
-          "is_main": false,
-          "thumbnails": [
-            {
-              "type": "thumb70x100",
-              "url": "https://images1.vinted.net/t/01_00d12_2APj1oJQkq6xPpC4HjW8UCNd/70x100/d5c5b856.jpeg?s=e39ab9b2c346245d402ee65adf9bbf548db6a024",
-              "width": 70,
-              "height": 100,
-              "original_size": null
-            },
-            {
-              "type": "thumb150x210",
-              "url": "https://images1.vinted.net/t/01_00d12_2APj1oJQkq6xPpC4HjW8UCNd/150x210/d5c5b856.jpeg?s=305870949b8bd54b36582588444b9ab1304919f0",
-              "width": 150,
-              "height": 210,
-              "original_size": null
-            },
-            {
-              "type": "thumb310x430",
-              "url": "https://images1.vinted.net/t/01_00d12_2APj1oJQkq6xPpC4HjW8UCNd/310x430/d5c5b856.jpeg?s=b5e243cb2e089e3a5b55febacdea5fb2493cc0fa",
-              "width": 310,
-              "height": 430,
-              "original_size": null
-            },
-            {
-              "type": "thumb428x624",
-              "url": "https://images1.vinted.net/t/01_00d12_2APj1oJQkq6xPpC4HjW8UCNd/f800/d5c5b856.jpeg?s=e915aa001bd15fa8dda03bf9c95fd26084d0ecf8",
-              "width": 321,
-              "height": 428,
-              "original_size": true
-            },
-            {
-              "type": "thumb624x428",
-              "url": "https://images1.vinted.net/t/01_00d12_2APj1oJQkq6xPpC4HjW8UCNd/f800/d5c5b856.jpeg?s=e915aa001bd15fa8dda03bf9c95fd26084d0ecf8",
-              "width": 468,
-              "height": 624,
-              "original_size": true
-            },
-            {
-              "type": "thumb364x428",
-              "url": "https://images1.vinted.net/t/01_00d12_2APj1oJQkq6xPpC4HjW8UCNd/f800/d5c5b856.jpeg?s=e915aa001bd15fa8dda03bf9c95fd26084d0ecf8",
-              "width": 273,
-              "height": 364,
-              "original_size": true
-            }
-          ],
-          "is_suspicious": false,
-          "is_hidden": false,
-          "extra": {},
-          "high_resolution": {
-            "id": "01_00d12_2APj1oJQkq6xPpC4HjW8UCNd",
-            "timestamp": 1783041130,
-            "orientation": 0
-          }
-        },
-        {
-          "id": 39399328133,
-          "image_no": 3,
-          "width": 600,
-          "height": 800,
-          "dominant_color": "#626768",
-          "dominant_color_opaque": "#D0D1D2",
-          "url": "https://images1.vinted.net/t/01_01680_1SsZbE9AunRr84LtDvMXytvH/f800/e98e9e1b.jpeg?s=9d03dd2f51e1538775f812fa84733c11d6da95da",
-          "full_size_url": "https://images1.vinted.net/tc/01_01680_1SsZbE9AunRr84LtDvMXytvH/e98e9e1b.jpeg?s=2c76ec395e233c39697759b667f36ad1f3be0569",
-          "is_main": false,
-          "thumbnails": [
-            {
-              "type": "thumb70x100",
-              "url": "https://images1.vinted.net/t/01_01680_1SsZbE9AunRr84LtDvMXytvH/70x100/e98e9e1b.jpeg?s=4d7df4c68443b20e3a47bc7ed8fa26d854e1d5ea",
-              "width": 70,
-              "height": 100,
-              "original_size": null
-            },
-            {
-              "type": "thumb150x210",
-              "url": "https://images1.vinted.net/t/01_01680_1SsZbE9AunRr84LtDvMXytvH/150x210/e98e9e1b.jpeg?s=671714179836b6c8ca2da4a55989cc99db9eec1b",
-              "width": 150,
-              "height": 210,
-              "original_size": null
-            },
-            {
-              "type": "thumb310x430",
-              "url": "https://images1.vinted.net/t/01_01680_1SsZbE9AunRr84LtDvMXytvH/310x430/e98e9e1b.jpeg?s=80d696ced33b3b2ed590dc91937850a725e5201b",
-              "width": 310,
-              "height": 430,
-              "original_size": null
-            },
-            {
-              "type": "thumb428x624",
-              "url": "https://images1.vinted.net/t/01_01680_1SsZbE9AunRr84LtDvMXytvH/f800/e98e9e1b.jpeg?s=9d03dd2f51e1538775f812fa84733c11d6da95da",
-              "width": 321,
-              "height": 428,
-              "original_size": true
-            },
-            {
-              "type": "thumb624x428",
-              "url": "https://images1.vinted.net/t/01_01680_1SsZbE9AunRr84LtDvMXytvH/f800/e98e9e1b.jpeg?s=9d03dd2f51e1538775f812fa84733c11d6da95da",
-              "width": 468,
-              "height": 624,
-              "original_size": true
-            },
-            {
-              "type": "thumb364x428",
-              "url": "https://images1.vinted.net/t/01_01680_1SsZbE9AunRr84LtDvMXytvH/f800/e98e9e1b.jpeg?s=9d03dd2f51e1538775f812fa84733c11d6da95da",
-              "width": 273,
-              "height": 364,
-              "original_size": true
-            }
-          ],
-          "is_suspicious": false,
-          "is_hidden": false,
-          "extra": {},
-          "high_resolution": {
-            "id": "01_01680_1SsZbE9AunRr84LtDvMXytvH",
-            "timestamp": 1783041130,
-            "orientation": 0
-          }
-        },
-        {
-          "id": 39399328134,
-          "image_no": 4,
-          "width": 600,
-          "height": 800,
-          "dominant_color": "#3B3D3E",
-          "dominant_color_opaque": "#C4C5C5",
-          "url": "https://images1.vinted.net/t/04_01bd2_47TreUrrpCi6Rz4gDtwawJ9t/r1/f800/9db44b30.jpeg?s=bab0c2fc6f58d06d19e6b764ae74b7511412f3a0",
-          "full_size_url": "https://images1.vinted.net/tc/04_01bd2_47TreUrrpCi6Rz4gDtwawJ9t/r1/9db44b30.jpeg?s=cddb0982d7e9fccedc8f8efb5ec26f4abbe2e0b7",
-          "is_main": false,
-          "thumbnails": [
-            {
-              "type": "thumb70x100",
-              "url": "https://images1.vinted.net/t/04_01bd2_47TreUrrpCi6Rz4gDtwawJ9t/r1/70x100/9db44b30.jpeg?s=bb3910e1a7b49119d4f0774993986886b202fbac",
-              "width": 70,
-              "height": 100,
-              "original_size": null
-            },
-            {
-              "type": "thumb150x210",
-              "url": "https://images1.vinted.net/t/04_01bd2_47TreUrrpCi6Rz4gDtwawJ9t/r1/150x210/9db44b30.jpeg?s=9019f4ae089e22fccb0cc8951fd0bd004f3099b3",
-              "width": 150,
-              "height": 210,
-              "original_size": null
-            },
-            {
-              "type": "thumb310x430",
-              "url": "https://images1.vinted.net/t/04_01bd2_47TreUrrpCi6Rz4gDtwawJ9t/r1/310x430/9db44b30.jpeg?s=541468a1b52a7626702b4dcbd2d52f825125a9ee",
-              "width": 310,
-              "height": 430,
-              "original_size": null
-            },
-            {
-              "type": "thumb428x624",
-              "url": "https://images1.vinted.net/t/04_01bd2_47TreUrrpCi6Rz4gDtwawJ9t/r1/f800/9db44b30.jpeg?s=bab0c2fc6f58d06d19e6b764ae74b7511412f3a0",
-              "width": 321,
-              "height": 428,
-              "original_size": true
-            },
-            {
-              "type": "thumb624x428",
-              "url": "https://images1.vinted.net/t/04_01bd2_47TreUrrpCi6Rz4gDtwawJ9t/r1/f800/9db44b30.jpeg?s=bab0c2fc6f58d06d19e6b764ae74b7511412f3a0",
-              "width": 468,
-              "height": 624,
-              "original_size": true
-            },
-            {
-              "type": "thumb364x428",
-              "url": "https://images1.vinted.net/t/04_01bd2_47TreUrrpCi6Rz4gDtwawJ9t/r1/f800/9db44b30.jpeg?s=bab0c2fc6f58d06d19e6b764ae74b7511412f3a0",
-              "width": 273,
-              "height": 364,
-              "original_size": true
-            }
-          ],
-          "is_suspicious": false,
-          "is_hidden": false,
-          "extra": {},
-          "high_resolution": {
-            "id": "04_01bd2_47TreUrrpCi6Rz4gDtwawJ9t",
-            "timestamp": 1783041130,
-            "orientation": 1
-          }
-        }
-      ],
-      "is_heavy_bulky": false,
-      "brand": "Nike",
-      "size": "50",
-      "status": "Good",
-      "item_box": {
-        "first_line": "Nike",
-        "second_line": "50 · Good",
-        "exposures": [],
-        "ff_exposures": [],
-        "accessibility_label": "Nike V2K Run, brand: Nike, condition: Good, size: 50, €40.00, €42.70 includes Vinted fee",
-        "item_id": 9307948464
-      },
-      "url": "https://www.vinted.ie/items/9307948464-nike-v2k-run",
-      "item_alert_type": null,
-      "promoted": false,
-      "can_push_up": false,
-      "can_edit": false,
-      "stats_visible": false,
-      "view_count": 0,
-      "push_up": {},
-      "item_closing_action": null
-    }
-  },
-  {
     "id": 9027404549,
     "title": "Saint Laurent “Bloodluster” Tee",
     "price": "200.0",
@@ -3544,6 +3170,380 @@
         "item_id": 9023104990
       },
       "url": "https://www.vinted.ie/items/9023104990-aw05-dior-homme-black-luster",
+      "item_alert_type": null,
+      "promoted": false,
+      "can_push_up": false,
+      "can_edit": false,
+      "stats_visible": false,
+      "view_count": 0,
+      "push_up": {},
+      "item_closing_action": null
+    }
+  },
+  {
+    "id": 9007061638,
+    "title": "Loewe Puzzle Denim Jeans",
+    "price": "90.0",
+    "currency": "EUR",
+    "url": "https://www.vinted.ie/items/9007061638-loewe-puzzle-denim-jeans",
+    "image": null,
+    "status": "New without tags",
+    "raw": {
+      "id": 9007061638,
+      "title": "Loewe Puzzle Denim Jeans",
+      "user_id": 3146447592,
+      "price": {
+        "amount": "90.0",
+        "currency_code": "EUR"
+      },
+      "currency": "EUR",
+      "user": {
+        "id": 3146447592,
+        "login": "arielogy",
+        "photo": {
+          "id": 349451664,
+          "width": 577,
+          "height": 800,
+          "temp_uuid": null,
+          "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/f800/0e493227.jpeg?s=b3dc37b6ac156bf558acbbccad0d99cc3aa0017f",
+          "full_size_url": "https://images1.vinted.net/tc/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/0e493227.jpeg?s=6ec2ee8a494492eb7110f3362ed411672fe98789",
+          "dominant_color": "#31abc2",
+          "dominant_color_opaque": "#C1E6ED",
+          "thumbnails": [
+            {
+              "type": "thumb310",
+              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/310x310/0e493227.jpeg?s=b7a47ebbace56601ed004eec0fcce2dcff041817",
+              "width": 310,
+              "height": 310,
+              "original_size": null
+            },
+            {
+              "type": "thumb150",
+              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/150x150/0e493227.jpeg?s=338e3447992ebed0ef1d553452e0d6105a0fabc3",
+              "width": 150,
+              "height": 150,
+              "original_size": null
+            },
+            {
+              "type": "thumb100",
+              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/100x100/0e493227.jpeg?s=534dfa408171c013434f4256a735aa83355c16ed",
+              "width": 100,
+              "height": 100,
+              "original_size": null
+            },
+            {
+              "type": "thumb50",
+              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/50x50/0e493227.jpeg?s=116d8eb3737724ec68f8b2ba457049e0ad04abfb",
+              "width": 50,
+              "height": 50,
+              "original_size": null
+            },
+            {
+              "type": "thumb20",
+              "url": "https://images1.vinted.net/t/01_02494_eEuX2oeb77Bkk14ZbunH3iLJ/20x20/0e493227.jpeg?s=d508fad579e85b5d22cb7583b1092f443943a070",
+              "width": 20,
+              "height": 20,
+              "original_size": null
+            }
+          ],
+          "is_suspicious": false,
+          "is_hidden": false,
+          "extra": {},
+          "orientation": null,
+          "high_resolution": {
+            "id": "01_02494_eEuX2oeb77Bkk14ZbunH3iLJ",
+            "timestamp": 1793648441,
+            "orientation": null
+          }
+        },
+        "profile_url": "https://www.vinted.ie/member/3146447592-arielogy",
+        "business": false
+      },
+      "path": "/items/9007061638-loewe-puzzle-denim-jeans",
+      "is_draft": false,
+      "is_closed": false,
+      "is_reserved": false,
+      "is_hidden": false,
+      "transaction_permitted": true,
+      "is_processing": false,
+      "is_business_user": false,
+      "favourite_count": 3,
+      "is_favourite": false,
+      "service_fee": {
+        "amount": "5.2",
+        "currency_code": "EUR"
+      },
+      "total_item_price": {
+        "amount": "95.2",
+        "currency_code": "EUR"
+      },
+      "photos": [
+        {
+          "id": 38108302612,
+          "image_no": 1,
+          "width": 600,
+          "height": 800,
+          "dominant_color": "#2F3944",
+          "dominant_color_opaque": "#C1C4C7",
+          "url": "https://images1.vinted.net/t/06_013d4_kECZEAj2AfuLCwWJ683LhdA7/f800/ee67d3cb.jpeg?s=3d438d7454ecae1927310cee6a7e66b3ceaaa480",
+          "full_size_url": "https://images1.vinted.net/tc/06_013d4_kECZEAj2AfuLCwWJ683LhdA7/ee67d3cb.jpeg?s=267c841bfc7031420cfcae01855ed45d818beb3c",
+          "is_main": true,
+          "thumbnails": [
+            {
+              "type": "thumb70x100",
+              "url": "https://images1.vinted.net/t/06_013d4_kECZEAj2AfuLCwWJ683LhdA7/70x100/ee67d3cb.jpeg?s=eed751acc2243531f46378fb552a5b4c81fba9d8",
+              "width": 70,
+              "height": 100,
+              "original_size": null
+            },
+            {
+              "type": "thumb150x210",
+              "url": "https://images1.vinted.net/t/06_013d4_kECZEAj2AfuLCwWJ683LhdA7/150x210/ee67d3cb.jpeg?s=9b983db8f2b3e94c9d621cab1d210c4d8350ee8d",
+              "width": 150,
+              "height": 210,
+              "original_size": null
+            },
+            {
+              "type": "thumb310x430",
+              "url": "https://images1.vinted.net/t/06_013d4_kECZEAj2AfuLCwWJ683LhdA7/310x430/ee67d3cb.jpeg?s=de3ff58496d8457cae461f02ced3998083cc11bb",
+              "width": 310,
+              "height": 430,
+              "original_size": null
+            },
+            {
+              "type": "thumb428x624",
+              "url": "https://images1.vinted.net/t/06_013d4_kECZEAj2AfuLCwWJ683LhdA7/f800/ee67d3cb.jpeg?s=3d438d7454ecae1927310cee6a7e66b3ceaaa480",
+              "width": 321,
+              "height": 428,
+              "original_size": true
+            },
+            {
+              "type": "thumb624x428",
+              "url": "https://images1.vinted.net/t/06_013d4_kECZEAj2AfuLCwWJ683LhdA7/f800/ee67d3cb.jpeg?s=3d438d7454ecae1927310cee6a7e66b3ceaaa480",
+              "width": 468,
+              "height": 624,
+              "original_size": true
+            },
+            {
+              "type": "thumb364x428",
+              "url": "https://images1.vinted.net/t/06_013d4_kECZEAj2AfuLCwWJ683LhdA7/f800/ee67d3cb.jpeg?s=3d438d7454ecae1927310cee6a7e66b3ceaaa480",
+              "width": 273,
+              "height": 364,
+              "original_size": true
+            }
+          ],
+          "is_suspicious": false,
+          "is_hidden": false,
+          "extra": {},
+          "high_resolution": {
+            "id": "06_013d4_kECZEAj2AfuLCwWJ683LhdA7",
+            "timestamp": 1779738201,
+            "orientation": 0
+          }
+        },
+        {
+          "id": 38108302615,
+          "image_no": 2,
+          "width": 600,
+          "height": 800,
+          "dominant_color": "#1F2D3C",
+          "dominant_color_opaque": "#BCC0C5",
+          "url": "https://images1.vinted.net/t/06_00a13_B8teyRbM6aLH9pytMazpoxYR/f800/5a6dacb3.jpeg?s=823d40c55d010a42d9ccd95b873454e8798d775e",
+          "full_size_url": "https://images1.vinted.net/tc/06_00a13_B8teyRbM6aLH9pytMazpoxYR/5a6dacb3.jpeg?s=c7e6a7869e6ac530038dcb9c198d8ee11c3fe00a",
+          "is_main": false,
+          "thumbnails": [
+            {
+              "type": "thumb70x100",
+              "url": "https://images1.vinted.net/t/06_00a13_B8teyRbM6aLH9pytMazpoxYR/70x100/5a6dacb3.jpeg?s=01d0b511bf7707d0f81dc823dbec0f91db588fee",
+              "width": 70,
+              "height": 100,
+              "original_size": null
+            },
+            {
+              "type": "thumb150x210",
+              "url": "https://images1.vinted.net/t/06_00a13_B8teyRbM6aLH9pytMazpoxYR/150x210/5a6dacb3.jpeg?s=d8b87f814c32949b12fac0faef3ffec0d63543c6",
+              "width": 150,
+              "height": 210,
+              "original_size": null
+            },
+            {
+              "type": "thumb310x430",
+              "url": "https://images1.vinted.net/t/06_00a13_B8teyRbM6aLH9pytMazpoxYR/310x430/5a6dacb3.jpeg?s=9b45b072efba4d33bc24a4d031830080d9edb68c",
+              "width": 310,
+              "height": 430,
+              "original_size": null
+            },
+            {
+              "type": "thumb428x624",
+              "url": "https://images1.vinted.net/t/06_00a13_B8teyRbM6aLH9pytMazpoxYR/f800/5a6dacb3.jpeg?s=823d40c55d010a42d9ccd95b873454e8798d775e",
+              "width": 321,
+              "height": 428,
+              "original_size": true
+            },
+            {
+              "type": "thumb624x428",
+              "url": "https://images1.vinted.net/t/06_00a13_B8teyRbM6aLH9pytMazpoxYR/f800/5a6dacb3.jpeg?s=823d40c55d010a42d9ccd95b873454e8798d775e",
+              "width": 468,
+              "height": 624,
+              "original_size": true
+            },
+            {
+              "type": "thumb364x428",
+              "url": "https://images1.vinted.net/t/06_00a13_B8teyRbM6aLH9pytMazpoxYR/f800/5a6dacb3.jpeg?s=823d40c55d010a42d9ccd95b873454e8798d775e",
+              "width": 273,
+              "height": 364,
+              "original_size": true
+            }
+          ],
+          "is_suspicious": false,
+          "is_hidden": false,
+          "extra": {},
+          "high_resolution": {
+            "id": "06_00a13_B8teyRbM6aLH9pytMazpoxYR",
+            "timestamp": 1779738201,
+            "orientation": 0
+          }
+        },
+        {
+          "id": 38108302620,
+          "image_no": 3,
+          "width": 600,
+          "height": 800,
+          "dominant_color": "#999EA4",
+          "dominant_color_opaque": "#E0E2E4",
+          "url": "https://images1.vinted.net/t/01_0093d_AriX32qiWKgupNCduy561t6Z/f800/2163f535.jpeg?s=a305dbcf3f8b83626b2fa283bbeb3edd56204ca4",
+          "full_size_url": "https://images1.vinted.net/tc/01_0093d_AriX32qiWKgupNCduy561t6Z/2163f535.jpeg?s=2d5299c339d2c22dae5aa988582202f4f48f63ae",
+          "is_main": false,
+          "thumbnails": [
+            {
+              "type": "thumb70x100",
+              "url": "https://images1.vinted.net/t/01_0093d_AriX32qiWKgupNCduy561t6Z/70x100/2163f535.jpeg?s=369f5027d8b53cbe79941a3c2299cc902eb8628d",
+              "width": 70,
+              "height": 100,
+              "original_size": null
+            },
+            {
+              "type": "thumb150x210",
+              "url": "https://images1.vinted.net/t/01_0093d_AriX32qiWKgupNCduy561t6Z/150x210/2163f535.jpeg?s=55fd9adeb962e0f24fdcdf33c192a26ee7066c58",
+              "width": 150,
+              "height": 210,
+              "original_size": null
+            },
+            {
+              "type": "thumb310x430",
+              "url": "https://images1.vinted.net/t/01_0093d_AriX32qiWKgupNCduy561t6Z/310x430/2163f535.jpeg?s=545d541aa8bef628c088ecc52505bd956f45e304",
+              "width": 310,
+              "height": 430,
+              "original_size": null
+            },
+            {
+              "type": "thumb428x624",
+              "url": "https://images1.vinted.net/t/01_0093d_AriX32qiWKgupNCduy561t6Z/f800/2163f535.jpeg?s=a305dbcf3f8b83626b2fa283bbeb3edd56204ca4",
+              "width": 321,
+              "height": 428,
+              "original_size": true
+            },
+            {
+              "type": "thumb624x428",
+              "url": "https://images1.vinted.net/t/01_0093d_AriX32qiWKgupNCduy561t6Z/f800/2163f535.jpeg?s=a305dbcf3f8b83626b2fa283bbeb3edd56204ca4",
+              "width": 468,
+              "height": 624,
+              "original_size": true
+            },
+            {
+              "type": "thumb364x428",
+              "url": "https://images1.vinted.net/t/01_0093d_AriX32qiWKgupNCduy561t6Z/f800/2163f535.jpeg?s=a305dbcf3f8b83626b2fa283bbeb3edd56204ca4",
+              "width": 273,
+              "height": 364,
+              "original_size": true
+            }
+          ],
+          "is_suspicious": false,
+          "is_hidden": false,
+          "extra": {},
+          "high_resolution": {
+            "id": "01_0093d_AriX32qiWKgupNCduy561t6Z",
+            "timestamp": 1779738201,
+            "orientation": 0
+          }
+        },
+        {
+          "id": 38108302629,
+          "image_no": 4,
+          "width": 600,
+          "height": 800,
+          "dominant_color": "#C6C9CC",
+          "dominant_color_opaque": "#EEEFF0",
+          "url": "https://images1.vinted.net/t/06_01d5d_UYDFoNqj6wkFDhMed8ziXAeR/f800/8da85567.jpeg?s=35ceb496d6e960d3b4b71dab8434030da8d37057",
+          "full_size_url": "https://images1.vinted.net/tc/06_01d5d_UYDFoNqj6wkFDhMed8ziXAeR/8da85567.jpeg?s=fc944328fa991937321335062d5104ad8ec9bf19",
+          "is_main": false,
+          "thumbnails": [
+            {
+              "type": "thumb70x100",
+              "url": "https://images1.vinted.net/t/06_01d5d_UYDFoNqj6wkFDhMed8ziXAeR/70x100/8da85567.jpeg?s=3badf4af5299ca89f0f45cb744edee52478ccd46",
+              "width": 70,
+              "height": 100,
+              "original_size": null
+            },
+            {
+              "type": "thumb150x210",
+              "url": "https://images1.vinted.net/t/06_01d5d_UYDFoNqj6wkFDhMed8ziXAeR/150x210/8da85567.jpeg?s=af68096f155543db82d61b17ae94901b45bd7537",
+              "width": 150,
+              "height": 210,
+              "original_size": null
+            },
+            {
+              "type": "thumb310x430",
+              "url": "https://images1.vinted.net/t/06_01d5d_UYDFoNqj6wkFDhMed8ziXAeR/310x430/8da85567.jpeg?s=cc4ae06d48c0bfe1fd764f0215e6c155566a5e39",
+              "width": 310,
+              "height": 430,
+              "original_size": null
+            },
+            {
+              "type": "thumb428x624",
+              "url": "https://images1.vinted.net/t/06_01d5d_UYDFoNqj6wkFDhMed8ziXAeR/f800/8da85567.jpeg?s=35ceb496d6e960d3b4b71dab8434030da8d37057",
+              "width": 321,
+              "height": 428,
+              "original_size": true
+            },
+            {
+              "type": "thumb624x428",
+              "url": "https://images1.vinted.net/t/06_01d5d_UYDFoNqj6wkFDhMed8ziXAeR/f800/8da85567.jpeg?s=35ceb496d6e960d3b4b71dab8434030da8d37057",
+              "width": 468,
+              "height": 624,
+              "original_size": true
+            },
+            {
+              "type": "thumb364x428",
+              "url": "https://images1.vinted.net/t/06_01d5d_UYDFoNqj6wkFDhMed8ziXAeR/f800/8da85567.jpeg?s=35ceb496d6e960d3b4b71dab8434030da8d37057",
+              "width": 273,
+              "height": 364,
+              "original_size": true
+            }
+          ],
+          "is_suspicious": false,
+          "is_hidden": false,
+          "extra": {},
+          "high_resolution": {
+            "id": "06_01d5d_UYDFoNqj6wkFDhMed8ziXAeR",
+            "timestamp": 1779738201,
+            "orientation": 0
+          }
+        }
+      ],
+      "is_heavy_bulky": false,
+      "brand": "Loewe",
+      "size": "L",
+      "status": "New without tags",
+      "item_box": {
+        "first_line": "Loewe",
+        "second_line": "L · New without tags",
+        "exposures": [],
+        "ff_exposures": [],
+        "accessibility_label": "Loewe Puzzle Denim Jeans, brand: Loewe, condition: New without tags, size: L, €90.00, €95.20 includes Vinted fee",
+        "item_id": 9007061638
+      },
+      "url": "https://www.vinted.ie/items/9007061638-loewe-puzzle-denim-jeans",
       "item_alert_type": null,
       "promoted": false,
       "can_push_up": false,
